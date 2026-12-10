@@ -1,0 +1,1 @@
+Prototipo escolar EBSG. Datos ficticios solo en memoria. Sin backend, Supabase, persistencia o secretos.
