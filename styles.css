@@ -4,3 +4,28 @@
 @media(max-width:760px){.cards3{grid-template-columns:1fr}.phead{align-items:flex-start}.phead h1{font-size:20px}.phead .buttons{flex-direction:column}.phead .buttons .btn{white-space:nowrap}.detail-grid{grid-template-columns:1fr}.receipt{padding:12px}.receipt-head{grid-template-columns:36px 1fr}.receipt-head>strong{grid-column:2}.receipt-head div{overflow-wrap:anywhere}.quick button{min-height:58px}}
 @media print{body{background:#fff}.receipt{max-width:none;padding:0}.receipt-disclaimer{color:#444}.wrap{overflow:visible}.receipt .table{min-width:0}}
 .chart polyline{fill:none;stroke:#45816c;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.chart .gridline{stroke:#edf1ee;stroke-dasharray:4}.chart text{font:9px Segoe UI,sans-serif;fill:#98a39d}.receipt-head{height:auto;position:static;top:auto;padding:0 0 14px;background:transparent;font-size:inherit;z-index:auto}.receipt-head>div{line-height:1.45}#modal:has(.receipt){width:min(860px,100%)}@media(max-width:700px){#modal:has(.receipt){width:100%}}
+/* Eden Bilingual School Garden: branding, tarifas por grado y carné imprimible */
+#side h2{font-size:17px;line-height:1.08;letter-spacing:-.03em}
+#side h2 small{font-size:10px;letter-spacing:.02em;text-transform:uppercase;margin-top:5px}
+header b{font-size:10px;white-space:nowrap}
+.price-matrix{min-width:480px}
+.grade-fee-input{width:100%;min-width:94px;height:32px;border:1px solid var(--line);border-radius:6px;padding:0 8px;font-size:10px}
+.tariff-controls{margin-top:12px}
+#modal:has(.student-card){width:min(560px,100%)}
+.student-card{width:min(100%,390px);aspect-ratio:1.586;margin:0 auto 12px;padding:18px 20px;border-radius:16px;background:linear-gradient(135deg,#194d42,#286e58);color:#fff;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 12px 28px #173c3028;overflow:hidden}
+.student-card-top{display:flex;align-items:center;gap:10px}
+.student-card-mark{width:38px;height:38px;border-radius:11px;background:#ffffff20;border:1px solid #ffffff55;display:grid;place-items:center;font-weight:800;font-size:18px;flex:none}
+.student-card-top b{display:block;font-size:12px}
+.student-card-top small,.student-card-body small{color:#e1eee8;font-size:8px;letter-spacing:.12em}
+.student-card-body{display:flex;align-items:center;gap:13px}
+.student-card-avatar{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#ffffff20;border:1px solid #ffffff55;font-size:18px;font-weight:700;flex:none}
+.student-card-body h2{font-size:17px;margin:4px 0;line-height:1.1}
+.student-card-body p{font-size:9px;margin:0 0 5px;color:#dceae4}
+.student-card-body strong{font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+.student-card-bottom{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #ffffff55;padding-top:8px;font-size:8px}
+.student-card-bottom span{max-width:58%}
+.card-print-note{margin:0 auto 12px;max-width:390px}
+@media(max-width:700px){header b{font-size:8px;max-width:47vw;overflow:hidden;text-overflow:ellipsis}.student-card{padding:14px 16px;border-radius:13px}.student-card-body h2{font-size:15px}.student-card-bottom{font-size:7px}}
+@media print{@page{margin:12mm}.student-card{width:85.6mm;height:54mm;aspect-ratio:auto;margin:0;padding:4mm;border-radius:3mm;box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}.student-card-mark{width:9mm;height:9mm}.student-card-avatar{width:14mm;height:14mm}.student-card-top b{font-size:9pt}.student-card-body h2{font-size:12pt}.student-card-bottom{font-size:6pt}.card-print-note{display:none}}
+
+
